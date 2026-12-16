@@ -27,7 +27,7 @@ function About({ isDarkMode }) {
               : "text-gray-700 leading-relaxed text-sm sm:text-base"
           }
         >
-          i like to write code, run on roads, and teach people how to code.
+          i like to vibe code, run on roads, and i used to teach people how to code :)
         </p>
         <div className="flex space-x-10 mt-4">
           <a
