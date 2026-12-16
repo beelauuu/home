@@ -25,14 +25,6 @@ const Navbar = ({ isDarkMode, toggleDarkMode }) => {
             teaching
           </a>
           <a
-            href="https://portfolio.beelau.dev"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-red-500 hover:text-red-400"
-          >
-            professional
-          </a>
-          <a
             href="https://www.strava.com/athletes/41098360"
             target="_blank"
             rel="noopener noreferrer"
