@@ -14,23 +14,23 @@ function Experience({ isDarkMode }) {
         future
       </p>
       <div className="space-y-2 text-sm sm:text-base">
-        <p>
-          <span className="text-red-400">- sub 2:40 marathon</span>
-          <span>
-            {" @ "}
-            {"boston marathon".split("").map((char, i) => (
-              <span
-                key={i}
-                style={{
-                  color: i % 2 === 0 ? "#123A7A" : "#F2C230",
-                }}
-              >
-                {char}
-              </span>
-            ))}
-          </span>
-        </p>
-      </div>
+  <p>
+    <span className="text-red-400">- sub 2:40 marathon</span>
+    <span>
+      {" "}
+      {"@ boston marathon".split("").map((char, i) => (
+        <span
+          key={i}
+          style={{
+            color: i % 2 === 0 ? "#F2C230" : "#123A7A",
+          }}
+        >
+          {char}
+        </span>
+      ))}
+    </span>
+  </p>
+</div>
       <p
         className={
           isDarkMode
