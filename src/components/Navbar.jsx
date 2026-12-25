@@ -72,12 +72,12 @@ const Navbar = ({ isDarkMode, toggleDarkMode }) => {
             teaching
           </a>
           <a
-            href="https://portfolio.beelau.dev"
+            href="https://blog.beelau.dev"
             target="_blank"
             rel="noopener noreferrer"
-            className="block text-red-500 hover:text-red-400"
+            className="text-red-500 hover:text-red-400"
           >
-            professional
+            blog
           </a>
           <a
             href="https://www.strava.com/athletes/41098360"
